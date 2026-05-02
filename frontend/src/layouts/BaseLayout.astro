@@ -1,5 +1,6 @@
 ---
 import "../index.css";
+import { ClientRouter } from "astro:transitions";
 import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { LeadMagnetPopup } from "../components/LeadMagnetPopup";
@@ -77,6 +78,9 @@ const {
         } catch (e) {}
       })();
     </script>
+
+    <!-- Astro View Transitions (SPA-feel navigation between pages) -->
+    <ClientRouter />
 
     <script type="application/ld+json" set:html={`{
       "@context": "https://schema.org",

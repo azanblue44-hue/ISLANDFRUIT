@@ -1,5 +1,127 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { TermsPage } from "../views/TermsPage";
+
+const sections = [
+  {
+    title: "1. Acceptance of Terms",
+    items: [
+      "By using this website, you confirm you are at least 13 years old.",
+      "You agree to use the site for lawful purposes only.",
+      "These terms apply to all visitors, users, and customers.",
+    ],
+  },
+  {
+    title: "2. Intellectual Property",
+    items: [
+      "All content on IslandFruitGuide (text, images, recipes, guides, ebooks) is owned by IslandFruitGuide unless stated otherwise.",
+      "You may share individual articles or recipes with proper attribution and a link back to the source.",
+      "You may NOT reproduce, resell, or distribute our paid ebooks or guides without written permission.",
+      "Our logo and brand name are trademarks of IslandFruitGuide.",
+    ],
+  },
+  {
+    title: "3. Digital Products & Purchases",
+    items: [
+      "All ebook and digital guide sales are final. Due to the digital nature of these products, we do not offer refunds unless the product is defective or significantly different from its description.",
+      "Upon purchase, you receive a personal, non-transferable license to use the digital product for personal use only.",
+      "You may not share, resell, or redistribute purchased digital products.",
+      "Download links are valid for 30 days after purchase. Contact us if you need a new link.",
+    ],
+  },
+  {
+    title: "4. Health & Medical Disclaimer",
+    items: [
+      "All health and nutritional information on IslandFruitGuide is for educational purposes ONLY.",
+      "Nothing on this site constitutes medical advice, diagnosis, or treatment.",
+      "Always consult a qualified healthcare professional before making dietary changes, especially if you have medical conditions or take medications.",
+      "Information about traditional or folk uses of fruits and leaves is cultural/historical in nature and is not a substitute for professional medical advice.",
+    ],
+  },
+  {
+    title: "5. User Conduct",
+    items: [
+      "You agree not to use the site to transmit harmful, illegal, or offensive content.",
+      "You agree not to attempt to hack, scrape en masse, or disrupt the site's functionality.",
+      "You agree not to impersonate other users or IslandFruitGuide staff.",
+      "Violation of these rules may result in termination of your account and access.",
+    ],
+  },
+  {
+    title: "6. Limitation of Liability",
+    items: [
+      "IslandFruitGuide is provided 'as is' without warranties of any kind.",
+      "We are not liable for any indirect, incidental, or consequential damages arising from your use of the site.",
+      "Our total liability for any claim is limited to the amount you paid for the product or service in question.",
+      "We are not responsible for the accuracy of third-party content linked from our site.",
+    ],
+  },
+  {
+    title: "7. Changes to Terms",
+    items: [
+      "We reserve the right to update these Terms of Service at any time.",
+      "Significant changes will be announced on this page with an updated date.",
+      "Continued use of the site after changes constitutes acceptance of the new terms.",
+    ],
+  },
+  {
+    title: "8. Governing Law",
+    items: [
+      "These terms are governed by the laws of Jamaica and applicable international regulations.",
+      "Any disputes shall be resolved through good-faith negotiation before any legal proceedings.",
+    ],
+  },
+];
 ---
-<BaseLayout title="Terms of Service | IslandFruitGuide"><TermsPage client:load /></BaseLayout>
+<BaseLayout title="Terms of Service | IslandFruitGuide" description="The terms under which you may use IslandFruitGuide and our digital products.">
+  <div class="animate-fade-in">
+    <div class="bg-gradient-to-r from-mango to-coral text-white py-12 lg:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav aria-label="Breadcrumb" class="mb-4 text-sm">
+          <ol class="flex items-center gap-2 text-white/80">
+            <li><a href="/" class="hover:text-white">Home</a></li>
+            <li aria-hidden="true">›</li>
+            <li aria-current="page" class="text-white">Terms of Service</li>
+          </ol>
+        </nav>
+        <h1 class="font-heading text-3xl lg:text-5xl font-bold">Terms of Service</h1>
+        <p class="text-white/80 mt-3 text-lg">Last updated: June 2025</p>
+      </div>
+    </div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+      <div class="bg-mango/10 border border-mango/20 rounded-2xl p-6 mb-10">
+        <p class="text-charcoal leading-relaxed">
+          By accessing or using <strong>IslandFruitGuide</strong> (islandfruitguide.com), you agree to
+          these Terms of Service. Please read them carefully.
+        </p>
+      </div>
+
+      {sections.map((section) => (
+        <div class="mb-10">
+          <h2 class="font-heading text-2xl font-bold text-charcoal mb-4">{section.title}</h2>
+          <ul class="space-y-2">
+            {section.items.map((item, i) => (
+              <li class="flex items-start gap-3 text-charcoal-light leading-relaxed">
+                <span class="w-5 h-5 bg-mango/20 text-amber-700 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0 mt-0.5">{i + 1}</span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+
+      <div class="bg-charcoal/5 rounded-2xl p-6 mt-10">
+        <h2 class="font-heading text-xl font-bold text-charcoal mb-3">Questions?</h2>
+        <p class="text-charcoal-light mb-4">If you have questions about these Terms, please contact us:</p>
+        <ul class="space-y-1 text-charcoal-light mb-4">
+          <li>legal@islandfruitguide.com</li>
+          <li>islandfruitguide.com/contact</li>
+        </ul>
+        <div class="flex gap-3 flex-wrap">
+          <a href="/contact" class="btn-primary text-sm inline-flex">Contact Us →</a>
+          <a href="/privacy" class="btn-secondary text-sm inline-flex">Privacy Policy →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

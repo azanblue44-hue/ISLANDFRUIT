@@ -15,6 +15,15 @@ export function Header() {
     setThemeMode(t);
     applyTheme(t);
     setCurrentRoute(parseRoute(window.location.pathname));
+
+    // Re-sync active route after Astro View Transitions navigations
+    const onPageLoad = () => {
+      setCurrentRoute(parseRoute(window.location.pathname));
+      setMobileOpen(false);
+      setLifeToolsOpen(false);
+    };
+    document.addEventListener("astro:page-load", onPageLoad);
+    return () => document.removeEventListener("astro:page-load", onPageLoad);
   }, []);
 
   const onToggleTheme = () => {

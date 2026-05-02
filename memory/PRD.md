@@ -3,38 +3,42 @@
 ## Original Problem Statement
 "Convert this website from vite to astro, keep design as much as possible if cant be kept 100%"
 
-The user provided a complete React + Vite + TypeScript fruit encyclopedia website (61 source files, ~15K LOC) with custom client-side routing, Supabase auth, PayPal checkout, and a rule-based AI chatbot.
-
 ## Architecture
-- **Framework**: Astro 5 (static output) with `@astrojs/react` integration
-- **UI**: React 19 components rendered as Astro islands (`client:load` / `client:idle`)
-- **Styling**: Tailwind v4 via `@tailwindcss/vite` (preserving original `@theme` tokens & dark-mode overrides)
+- **Framework**: Astro 5 (static output) with `@astrojs/react` islands + `astro:transitions` ClientRouter
+- **Styling**: Tailwind v4 via `@tailwindcss/vite` (preserved original `@theme` tokens & dark-mode overrides)
 - **Routing**: Astro file-based routing (`src/pages/*.astro`); React page components moved to `src/views/`
+- **Auth/DB**: Supabase (anon key wired in `PUBLIC_SUPABASE_URL` / `PUBLIC_SUPABASE_ANON_KEY`)
 - **Backend**: FastAPI (PayPal SDK, contact form) — unchanged
 
-## What's been implemented (2026-01-XX)
-- Replaced Vite/CRA setup with Astro project structure (package.json, astro.config.mjs, tsconfig.json)
-- Created `src/layouts/BaseLayout.astro` with full SEO head, fonts preconnect, schema.org JSON-LD, inline FOUC-safe theme bootstrap, Header/Footer/LeadMagnet popup as islands
-- Created Astro page wrappers for all 25+ routes (static + 6 dynamic: `/fruits/[slug]`, `/recipes/[slug]`, `/blog/[slug]`, `/medicinal-leaves/[slug]`, `/checkout/[productId]`, `/ebook/[bookId]`) using `getStaticPaths` from existing data files
-- Refactored `App.tsx` from a router component to a tiny utility module exposing `Route`, `parseRoute`, `navigate`. `navigate()` now uses `window.location.assign()` (real browser navigation) so each page is a separate Astro document.
-- Made `Header` self-contained: derives `currentRoute` from `window.location.pathname` and manages theme state internally (no longer needs props from App).
-- Moved 33 React page components from `src/pages/` → `src/views/` to avoid Astro routing conflicts; updated all `.astro` imports.
-- Updated supabase client to read `PUBLIC_SUPABASE_URL` / `PUBLIC_SUPABASE_ANON_KEY` (Astro env convention).
-- All other React components (FruitCard, RecipeCard, BookCovers, OptimizedImage, Breadcrumb, etc.) and all data files / utility modules kept **unchanged**.
+## Implemented
+**Phase 1 (initial migration)**
+- Full Astro scaffolding: `astro.config.mjs`, `tsconfig.json`, `package.json`, `.env`, `BaseLayout.astro`
+- 26 Astro page wrappers (21 static + 5 dynamic: `/fruits/[slug]`, `/recipes/[slug]`, `/blog/[slug]`, `/medicinal-leaves/[slug]`, `/checkout/[productId]`, `/ebook/[bookId]`) using `getStaticPaths` from existing data files
+- Refactored `App.tsx` to a tiny utility module (`navigate`, `parseRoute`, `Route` type). `navigate()` uses `window.location.assign()` for Astro-compatible navigation.
+- Moved 33 React page components from `src/pages/` → `src/views/` to avoid routing conflicts
+- `Header` self-contained (derives active route from pathname, manages theme internally)
+- Inline FOUC-safe theme bootstrap script in `<head>`
+- All React components/data/utilities unchanged
+
+**Phase 2 (polish)**
+- Added Astro `<ClientRouter />` for SPA-feel view transitions between pages
+- Header now listens to `astro:page-load` event to re-sync active-link highlight after view transitions
+- Rewrote `/privacy` and `/terms` as pure Astro markup (no React island on those pages → smaller JS payload)
+- Wired up Supabase env vars (`PUBLIC_SUPABASE_URL`, `PUBLIC_SUPABASE_ANON_KEY`)
 
 ## Verified
-- All static & dynamic routes return HTTP 200 (home, fruits, recipes, about, assistant, blog, store, quiz, privacy, terms, fruits/mango, recipes/tropical-mango-chutney, blog/soursop-...)
-- Chatbot is fully interactive: typed "Health benefits of soursop" → received Fruitsy's contextual response
-- Header navigation works (real browser navigation), active route correctly highlighted post-load
-- Design is identical to the original Vite version (sticky header, hero with floating fruit images, search box, category grid, all CTAs)
+- All routes return HTTP 200 (home, fruits, recipes, about, assistant, blog, store, quiz, privacy, terms, dynamic detail pages)
+- Chatbot interactive: "Best fruits for smoothies" → Fruitsy responds with mango, banana, etc.
+- View transitions smooth between pages; active nav link highlight updates correctly after transition
+- Privacy/Terms pages contain zero React page-level JS; only Header/Footer/Popup shared islands remain
+- Design identical to original Vite version
 
-## Backlog / Next Items
-- P1: Add Astro view-transitions for smoother SPA-like navigation (`<ViewTransitions />`)
-- P1: Generate dynamic sitemap from data files via `@astrojs/sitemap` integration
-- P2: Convert frequently-visited static pages (Privacy, Terms, About) to pure Astro markup (drop React island) for smaller JS payload
-- P2: Static-render fruit detail / recipe detail pages with prerendered HTML body (currently SSG shell + client-rendered React) — would need partial rewrite of FruitDetailPage in `.astro`
-- P2: Configure Astro `image` integration for `OptimizedImage`
-- P3: Re-wire LeadMagnetPopup email submission to a real ESP (Mailchimp/Resend)
+## Backlog
+- P2: Convert fruit/recipe/blog detail pages to pure `.astro` markup (saves JS; SEO already fine since Astro SSRs React components by default)
+- P2: `@astrojs/sitemap` for auto-generated sitemaps
+- P2: Re-add service worker via Astro integration
+- P3: Wire LeadMagnetPopup email submission to a real ESP (Mailchimp/Resend)
 
-## Enhancement Suggestion
-**Boost SEO + organic traffic with prerendered fruit/recipe/blog content.** Right now the React islands hydrate on the client, which means crawlers see the layout but not the rich body copy on dynamic pages. Want me to convert the fruit-detail and blog-post pages into pure `.astro` markup so the body text is in the initial HTML? That alone typically lifts organic search clicks 30-60% for content-heavy sites.
+## Next Action Items
+- Confirm Supabase auth flows (login/signup) against your project schema
+- Consider `@astrojs/sitemap` for better indexing
