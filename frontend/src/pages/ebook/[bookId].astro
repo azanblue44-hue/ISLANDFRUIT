@@ -1,0 +1,14 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { EbookPreviewPage } from "../../views/EbookPreviewPage";
+
+export function getStaticPaths() {
+  const ids = ["caribbean-fruit-guide", "soursop-guide", "superfruits-guide"];
+  return ids.map((id) => ({ params: { bookId: id } }));
+}
+
+const { bookId } = Astro.params;
+---
+<BaseLayout title="Ebook Preview | IslandFruitGuide">
+  <EbookPreviewPage bookId={bookId!} client:load />
+</BaseLayout>

@@ -1,0 +1,32 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { CheckoutPage } from "../../views/CheckoutPage";
+
+const PRODUCT_IDS = [
+  "ebook-caribbean-fruit-guide",
+  "ebook-soursop-guide",
+  "ebook-superfruits-guide",
+  "ebook-tropical-drinks-collection",
+  "guide-income-starter-kit",
+  "guide-wellness-plan",
+  "bundle-complete",
+];
+
+export function getStaticPaths() {
+  const ids = [
+    "ebook-caribbean-fruit-guide",
+    "ebook-soursop-guide",
+    "ebook-superfruits-guide",
+    "ebook-tropical-drinks-collection",
+    "guide-income-starter-kit",
+    "guide-wellness-plan",
+    "bundle-complete",
+  ];
+  return ids.map((id) => ({ params: { productId: id } }));
+}
+
+const { productId } = Astro.params;
+---
+<BaseLayout title="Checkout | IslandFruitGuide">
+  <CheckoutPage productId={productId!} client:load />
+</BaseLayout>

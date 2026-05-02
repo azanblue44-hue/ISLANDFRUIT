@@ -1,0 +1,16 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { RecipeDetailPage } from "../../views/RecipeDetailPage";
+import { recipes } from "../../data/recipes";
+
+export function getStaticPaths() {
+  return recipes.map((r) => ({ params: { slug: r.slug } }));
+}
+
+const { slug } = Astro.params;
+const recipe = recipes.find((r) => r.slug === slug);
+const title = recipe ? `${recipe.title} | IslandFruitGuide Recipes` : "Recipe | IslandFruitGuide";
+---
+<BaseLayout title={title}>
+  <RecipeDetailPage slug={slug!} client:load />
+</BaseLayout>

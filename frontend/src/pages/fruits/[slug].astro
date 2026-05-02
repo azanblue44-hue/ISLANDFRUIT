@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { FruitDetailPage } from "../../views/FruitDetailPage";
+import { fruits } from "../../data/fruits";
+
+export function getStaticPaths() {
+  return fruits.map((f) => ({ params: { slug: f.slug } }));
+}
+
+const { slug } = Astro.params;
+const fruit = fruits.find((f) => f.slug === slug);
+const title = fruit
+  ? `${fruit.name} — Health Benefits, Nutrition & Recipes | IslandFruitGuide`
+  : "Fruit | IslandFruitGuide";
+const description = fruit
+  ? `Learn about ${fruit.name}: health benefits, nutrition, seasonality, and how to enjoy it.`
+  : undefined;
+---
+<BaseLayout title={title} description={description}>
+  <FruitDetailPage slug={slug!} client:load />
+</BaseLayout>

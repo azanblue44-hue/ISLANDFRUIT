@@ -1,0 +1,14 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { MedicinalLeafDetailPage } from "../../views/MedicinalLeafDetailPage";
+import { medicinalLeaves } from "../../data/medicinalLeaves";
+
+export function getStaticPaths() {
+  return medicinalLeaves.map((l) => ({ params: { slug: l.slug } }));
+}
+
+const { slug } = Astro.params;
+---
+<BaseLayout title="Medicinal Leaf | IslandFruitGuide">
+  <MedicinalLeafDetailPage slug={slug!} client:load />
+</BaseLayout>

@@ -1,0 +1,17 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { BlogPostPage } from "../../views/BlogPostPage";
+import { blogPosts } from "../../data/blogPosts";
+
+export function getStaticPaths() {
+  return blogPosts.map((p) => ({ params: { slug: p.slug } }));
+}
+
+const { slug } = Astro.params;
+const post = blogPosts.find((p) => p.slug === slug);
+const title = post ? `${post.title} | IslandFruitGuide Blog` : "Blog | IslandFruitGuide";
+const description = post?.excerpt;
+---
+<BaseLayout title={title} description={description}>
+  <BlogPostPage slug={slug!} client:load />
+</BaseLayout>
