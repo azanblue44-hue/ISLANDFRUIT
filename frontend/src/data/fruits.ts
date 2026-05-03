@@ -28,7 +28,7 @@ export interface Fruit {
   leaf_medicine?: LeafMedicine;
 }
 
-const SUPABASE_STORAGE = "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public";
+const SUPABASE_STORAGE = "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public";
 
 export const fruits: Fruit[] = [
   {

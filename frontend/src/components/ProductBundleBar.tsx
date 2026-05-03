@@ -13,7 +13,7 @@ export function ProductBundleBar({ context = "your order" }: Props) {
   const [email, setEmail] = useState("");
   const [showInput, setShowInput] = useState(false);
 
-  const isSubscribed = !!window.localStorage.getItem(EMAIL_STORAGE_KEY);
+  const isSubscribed = typeof window !== "undefined" && !!window.localStorage.getItem(EMAIL_STORAGE_KEY);
 
   if (dismissed) return null;
 

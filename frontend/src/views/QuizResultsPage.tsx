@@ -35,7 +35,7 @@ const RESULTS = [
 export function QuizResultsPage() {
   const [email, setEmail] = useState("");
   const [submitted, setSubmitted] = useState(false);
-  const score = Number(window.sessionStorage.getItem("ifg_quiz_score") || 0);
+  const score = typeof window !== "undefined" ? Number(window.sessionStorage.getItem("ifg_quiz_score") || 0) : 0;
 
   const result = RESULTS.find(r => score >= r.min && score <= r.max) || RESULTS[0];
 

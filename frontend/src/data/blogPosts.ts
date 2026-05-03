@@ -11,7 +11,7 @@ export interface BlogPost {
   content: string[];
 }
 
-const SUPABASE_STORAGE = "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public";
+const SUPABASE_STORAGE = "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public";
 
 export const blogPosts: BlogPost[] = [
   {
@@ -61,7 +61,7 @@ export const blogPosts: BlogPost[] = [
     title: "Classic Jamaican-Style Soursop Juice Recipe",
     excerpt: "The quintessential Caribbean soursop drink — creamy, fragrant, and deeply refreshing. Made with condensed milk, nutmeg, and vanilla.",
     category: "Recipes",
-    image_url: `${SUPABASE_STORAGE}/recipe-images/fruit-soursop-juice.webp`,
+    image_url: `${SUPABASE_STORAGE}/recipe-images/recipe-soursop-juice.webp`,
     date: "2025-02-01",
     readTime: "4 min read",
     relatedFruitSlugs: ["soursop"],

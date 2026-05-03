@@ -46,7 +46,7 @@ export function SuperfruitsBookCover({ size = "lg", rotate = false }: Props) {
           {/* Soursop */}
           <div className={`${size === "sm" ? "w-7 h-7" : size === "md" ? "w-10 h-10" : size === "lg" ? "w-14 h-14" : "w-16 h-16"} rounded-full border-2 border-[#FFD54F]/60 overflow-hidden bg-[#2E7D32] flex items-center justify-center`}>
             <img
-              src="https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruit-images/fruit-soursop.jpg"
+              src="https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruit-images/fruit-soursop.jpg"
               alt="Soursop"
               className="w-full h-full object-cover"
               onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }}
@@ -55,7 +55,7 @@ export function SuperfruitsBookCover({ size = "lg", rotate = false }: Props) {
           {/* Papaya */}
           <div className={`${size === "sm" ? "w-7 h-7" : size === "md" ? "w-10 h-10" : size === "lg" ? "w-14 h-14" : "w-16 h-16"} rounded-full border-2 border-[#FFD54F]/60 overflow-hidden bg-[#FF6F00] flex items-center justify-center -mt-1`}>
             <img
-              src="https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruit-images/fruit-papaya.jpg"
+              src="https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruit-images/fruit-papaya.jpg"
               alt="Papaya"
               className="w-full h-full object-cover"
               onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }}
@@ -64,7 +64,7 @@ export function SuperfruitsBookCover({ size = "lg", rotate = false }: Props) {
           {/* Banana */}
           <div className={`${size === "sm" ? "w-7 h-7" : size === "md" ? "w-10 h-10" : size === "lg" ? "w-14 h-14" : "w-16 h-16"} rounded-full border-2 border-[#FFD54F]/60 overflow-hidden bg-[#F9A825] flex items-center justify-center`}>
             <img
-              src="https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruit-images/fruit-banana.jpg"
+              src="https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruit-images/fruit-banana.jpg"
               alt="Banana"
               className="w-full h-full object-cover"
               onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }}

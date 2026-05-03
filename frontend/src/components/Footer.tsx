@@ -1,6 +1,6 @@
 import { navigate } from "../App";
 
-const LOGO_URL = "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/brand-assets/logo.png";
+const LOGO_URL = "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/brand-assets/logo.png";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();

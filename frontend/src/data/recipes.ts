@@ -13,7 +13,7 @@ export interface Recipe {
   description: string;
 }
 
-const SUPABASE_STORAGE = "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public";
+const SUPABASE_STORAGE = "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public";
 
 export const recipes: Recipe[] = [
   {
@@ -73,7 +73,7 @@ export const recipes: Recipe[] = [
       "Serve with curried dishes, grilled meats, or as a dip with crackers."
     ],
     related_fruit_ids: ["5"],
-    image_url: `${SUPABASE_STORAGE}/recipe-images/fruit-mango-chutney.webp`,
+    image_url: `${SUPABASE_STORAGE}/recipe-images/recipe-mango-chutney.webp`,
     slug: "tropical-mango-chutney",
     prep_time: "15 min",
     cook_time: "40 min",
@@ -102,7 +102,7 @@ export const recipes: Recipe[] = [
       "Serve over ice. Garnish with a dash of nutmeg."
     ],
     related_fruit_ids: ["3"],
-    image_url: `${SUPABASE_STORAGE}/recipe-images/fruit-soursop-juice.webp`,
+    image_url: `${SUPABASE_STORAGE}/recipe-images/recipe-soursop-juice.webp`,
     slug: "soursop-juice-caribbean-style",
     prep_time: "15 min",
     cook_time: "0 min",
@@ -187,7 +187,7 @@ export const recipes: Recipe[] = [
       "Serve immediately and enjoy this tropical breakfast bowl."
     ],
     related_fruit_ids: ["8", "13"],
-    image_url: `${SUPABASE_STORAGE}/recipe-images/fruit-papaya-smoothie.webp`,
+    image_url: `${SUPABASE_STORAGE}/recipe-images/recipe-papaya-smoothie.webp`,
     slug: "papaya-smoothie-bowl",
     prep_time: "10 min",
     cook_time: "0 min",
@@ -244,7 +244,7 @@ export const recipes: Recipe[] = [
       "Let cool and harden completely before eating. Store in an airtight container."
     ],
     related_fruit_ids: ["11"],
-    image_url: `${SUPABASE_STORAGE}/recipe-images/fruit-coconut-drops.webp`,
+    image_url: `${SUPABASE_STORAGE}/recipe-images/recipe-coconut-drops.webp`,
     slug: "caribbean-coconut-drops",
     prep_time: "15 min",
     cook_time: "25 min",
@@ -309,7 +309,7 @@ export const recipes: Recipe[] = [
       "Chill and serve over ice. Stir before serving as pulp settles."
     ],
     related_fruit_ids: ["15"],
-    image_url: `${SUPABASE_STORAGE}/recipe-images/fruit-june-plum-juice.webp`,
+    image_url: `${SUPABASE_STORAGE}/recipe-images/recipe-june-plum-juice.webp`,
     slug: "june-plum-juice",
     prep_time: "10 min",
     cook_time: "15 min",
@@ -374,7 +374,7 @@ export const recipes: Recipe[] = [
       "Serve immediately as a stunning side dish or light lunch."
     ],
     related_fruit_ids: ["5"],
-    image_url: `${SUPABASE_STORAGE}/recipe-images/fruit-starfruit-dish.webp`,
+    image_url: `${SUPABASE_STORAGE}/recipe-images/recipe-starfruit-dish.webp`,
     slug: "starfruit-tropical-salad",
     prep_time: "15 min",
     cook_time: "0 min",

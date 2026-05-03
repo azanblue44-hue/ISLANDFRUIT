@@ -106,7 +106,7 @@ export function SoursopBookCover({ size = "lg", rotate = false }: SoursopBookCov
               }}
             >
               <img
-                src="https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruit-images/fruit-soursop.jpg"
+                src="https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruit-images/fruit-soursop.jpg"
                 alt="Soursop fruit"
                 className="w-full h-full object-cover rounded-full"
                 onError={(e) => {

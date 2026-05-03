@@ -246,7 +246,7 @@ export function generateRecipeSchema(recipe: {
 export function optimizeCoreWebVitals() {
   // Preconnect to critical domains
   addPreconnect([
-    'https://raguzwxnrdanynjnppze.supabase.co',
+    'https://xdtqctmkjracusybbspr.supabase.co',
     'https://fonts.googleapis.com',
     'https://fonts.gstatic.com'
   ]);

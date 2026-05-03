@@ -245,11 +245,11 @@ export function selectMixerImage(primary: Fruit, method: PreparationMethod): { u
   const slug = primary.slug;
 
   const map: Record<string, Partial<Record<PreparationMethod, string>>> = {
-    "soursop": { "Juice": "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/recipe-images/fruit-soursop-juice.webp" },
-    "june-plum": { "Juice": "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/recipe-images/fruit-june-plum-juice.webp" },
-    "hog-plum": { "Sauce / Pepper Sauce": "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/recipe-images/recipe-hog-plum-pepper-sauce.png" },
-    "sweetsop": { "Ice Cream": "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/recipe-images/recipe-sweetsop-icecream.png" },
-    "passion-fruit": { "Dessert": "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/recipe-images/recipe-passion-fruit-mousse.png" },
+    "soursop": { "Juice": "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/recipe-images/recipe-soursop-juice.webp" },
+    "june-plum": { "Juice": "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/recipe-images/recipe-june-plum-juice.webp" },
+    "hog-plum": { "Sauce / Pepper Sauce": "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/recipe-images/recipe-hog-plum-pepper-sauce.png" },
+    "sweetsop": { "Ice Cream": "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/recipe-images/recipe-sweetsop-icecream.png" },
+    "passion-fruit": { "Dessert": "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/recipe-images/recipe-passion-fruit-mousse.png" },
   };
 
   const url = map[slug]?.[method];

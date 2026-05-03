@@ -9,8 +9,8 @@ import { getRecentState } from "../utils/personalization";
 import { OptimizedImage } from "../components/OptimizedImage";
 import { setupPageSEO } from "../utils/seo";
 
-const HERO_BANNER = "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/brand-assets/banner-hero.webp";
-const MANGO_IMG = "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruit-images/fruit-mango.jpg";
+const HERO_BANNER = "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/brand-assets/banner-hero.webp";
+const MANGO_IMG = "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruit-images/fruit-mango.jpg";
 
 export function HomePage() {
   const [searchQuery, setSearchQuery] = useState("");
@@ -120,7 +120,7 @@ export function HomePage() {
                 {/* Floating fruit bubbles with real images */}
                 <div className="absolute -top-4 -left-4 bg-white/30 backdrop-blur-sm rounded-2xl p-1 shadow-xl w-16 h-16 overflow-hidden border border-white/20">
                   <OptimizedImage
-                    src="https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruit-images/fruit-ackee.jpg"
+                    src="https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruit-images/fruit-ackee.jpg"
                     alt="Fresh ackee tropical fruit – IslandFruitGuide"
                     width={64}
                     height={64}
@@ -131,7 +131,7 @@ export function HomePage() {
                 </div>
                 <div className="absolute -bottom-2 -left-8 bg-white/30 backdrop-blur-sm rounded-2xl p-1 shadow-xl w-16 h-16 overflow-hidden border border-white/20">
                   <OptimizedImage
-                    src="https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruit-images/fruit-coconut.jpg"
+                    src="https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruit-images/fruit-coconut.jpg"
                     alt="Fresh coconut tropical fruit – IslandFruitGuide"
                     width={64}
                     height={64}
@@ -142,7 +142,7 @@ export function HomePage() {
                 </div>
                 <div className="absolute -top-2 -right-6 bg-white/30 backdrop-blur-sm rounded-2xl p-1 shadow-xl w-16 h-16 overflow-hidden border border-white/20">
                   <OptimizedImage
-                    src="https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruit-images/fruit-passion-fruit.png"
+                    src="https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruit-images/fruit-passion-fruit.png"
                     alt="Fresh passion fruit tropical fruit – IslandFruitGuide"
                     width={64}
                     height={64}
@@ -153,7 +153,7 @@ export function HomePage() {
                 </div>
                 <div className="absolute -bottom-4 -right-4 bg-white/30 backdrop-blur-sm rounded-2xl p-1 shadow-xl w-16 h-16 overflow-hidden border border-white/20">
                   <OptimizedImage
-                    src="https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruit-images/fruit-papaya.jpg"
+                    src="https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruit-images/fruit-papaya.jpg"
                     alt="Fresh papaya tropical fruit – IslandFruitGuide"
                     width={64}
                     height={64}

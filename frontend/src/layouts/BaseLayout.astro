@@ -16,7 +16,7 @@ const {
   title = "IslandFruitGuide — Tropical Fruit Encyclopedia, Recipes & Health Benefits",
   description = "Discover Caribbean and tropical fruits with IslandFruitGuide. Explore health benefits, seasonal guides, recipes, and expert tips — from ackee to soursop.",
   canonical = "https://islandfruitguide.com",
-  ogImage = "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/brand-assets/banner-hero.webp",
+  ogImage = "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/brand-assets/banner-hero.webp",
 } = Astro.props;
 ---
 <!doctype html>
@@ -44,22 +44,41 @@ const {
     <meta name="theme-color" content="#1F7A4D" />
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="alternate icon" href="https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/brand-assets/logo.png" type="image/png" />
+    <link rel="alternate icon" href="https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/brand-assets/logo.png" type="image/png" />
 
     <!-- DNS Prefetch and Preconnect for Performance -->
     <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
     <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
-    <link rel="dns-prefetch" href="https://raguzwxnrdanynjnppze.supabase.co" />
+    <link rel="dns-prefetch" href="https://xdtqctmkjracusybbspr.supabase.co" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://raguzwxnrdanynjnppze.supabase.co" crossorigin />
+    <link rel="preconnect" href="https://xdtqctmkjracusybbspr.supabase.co" crossorigin />
 
     <!-- Preload LCP image + logo -->
-    <link rel="preload" as="image" href="https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/brand-assets/banner-hero.webp" fetchpriority="high" />
-    <link rel="preload" as="image" href="https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/brand-assets/logo.png" fetchpriority="high" />
+    <link rel="preload" as="image" href="https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/brand-assets/banner-hero.webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/brand-assets/logo.png" fetchpriority="high" />
 
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Kill-switch: aggressively unregister any old service worker + clear its caches.
+         The previous Vite build registered /sw.js which could cache blank pages. -->
+    <script is:inline>
+      (function () {
+        try {
+          if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.getRegistrations().then(function (regs) {
+              regs.forEach(function (r) { r.unregister(); });
+            });
+            if (window.caches && caches.keys) {
+              caches.keys().then(function (keys) {
+                keys.forEach(function (k) { caches.delete(k); });
+              });
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
 
     <!-- Inline theme bootstrap to avoid FOUC -->
     <script is:inline>

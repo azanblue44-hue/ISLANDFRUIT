@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { navigate, parseRoute, type Route } from "../App";
 import { applyTheme, getInitialTheme, toggleTheme as flipTheme, type ThemeMode } from "../utils/theme";
 
-const LOGO_URL = "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/brand-assets/logo.png";
+const LOGO_URL = "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/brand-assets/logo.png";
 
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);

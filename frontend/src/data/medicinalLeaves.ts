@@ -123,7 +123,7 @@ export const medicinalLeaves: MedicinalLeaf[] = [
       "Diabetes / blood sugar medications",
       "Sedative medications (CNS depressants)"
     ],
-    image_id: "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-soursop-leaf.png",
+    image_id: "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-soursop-leaf.png",
     source_notes: "Caribbean ethnobotanical tradition. Laboratory research on annonacin published in Journal of Natural Products (1996). Neurotoxicity link documented in Movement Disorders journal (2012).",
     slug: "soursop-leaf",
     fruit_id: "3",
@@ -175,7 +175,7 @@ export const medicinalLeaves: MedicinalLeaf[] = [
       "Blood sugar medications (hypoglycemics)",
       "Anticoagulant / blood thinners"
     ],
-    image_id: "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-guava-leaf.png",
+    image_id: "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-guava-leaf.png",
     source_notes: "Journal of Ethnopharmacology — guava leaf for digestive health. Nutrition & Metabolism (2010) — blood glucose study. Traditional Caribbean and South Asian ethnobotany.",
     slug: "guava-leaf",
     fruit_id: "10",
@@ -228,7 +228,7 @@ export const medicinalLeaves: MedicinalLeaf[] = [
       "Platelet medications",
       "Latex allergy cross-reactivity"
     ],
-    image_id: "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-papaya-leaf.png",
+    image_id: "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-papaya-leaf.png",
     source_notes: "Emerging clinical research on papaya leaf and platelet support. Traditional Caribbean and South Asian ethnobotany. Culinary use of papain for tenderizing is well-established.",
     slug: "papaya-leaf",
     fruit_id: "8",
@@ -275,7 +275,7 @@ export const medicinalLeaves: MedicinalLeaf[] = [
       "Anticoagulants",
       "Mango / urushiol allergy (related to poison ivy)"
     ],
-    image_id: "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-mango-leaf.png",
+    image_id: "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-mango-leaf.png",
     source_notes: "Traditional Ayurvedic medicine and Caribbean folk use. Mango allergy connection documented via urushiol cross-reactivity (Anacardiaceae family).",
     slug: "mango-leaf",
     fruit_id: "5",
@@ -321,7 +321,7 @@ export const medicinalLeaves: MedicinalLeaf[] = [
       "Antihypertensive medications (blood pressure)",
       "Latex sensitivity"
     ],
-    image_id: "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-breadfruit-leaf.png",
+    image_id: "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-breadfruit-leaf.png",
     source_notes: "Caribbean ethnobotany tradition. Used extensively across Jamaica, Trinidad, and Barbados. Polynesian traditional medicine reference.",
     slug: "breadfruit-leaf",
     fruit_id: "2",
@@ -369,7 +369,7 @@ export const medicinalLeaves: MedicinalLeaf[] = [
       "Anticoagulants",
       "Alcohol (hard block)"
     ],
-    image_id: "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-passion-fruit-leaf.png",
+    image_id: "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-passion-fruit-leaf.png",
     source_notes: "Passiflora leaf sedative properties documented in clinical literature. Traditional Caribbean and South American use. Chrysin and vitexin GABA-receptor activity research.",
     slug: "passion-fruit-leaf",
     fruit_id: "6",
@@ -421,7 +421,7 @@ export const medicinalLeaves: MedicinalLeaf[] = [
       "Antihypertensive medications",
       "Pet safety concern (toxic to animals — not for human topical use around pets)"
     ],
-    image_id: "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-avacado-leaf.png",
+    image_id: "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-avacado-leaf.png",
     source_notes: "Avocado persin toxicology documented in veterinary literature. West Indian vs Guatemalan variety distinction from USDA botanical records. Traditional Mexican culinary use of avocado leaves is well-established.",
     slug: "avocado-leaf",
     fruit_id: "19",
@@ -474,7 +474,7 @@ export const medicinalLeaves: MedicinalLeaf[] = [
       "Blood sugar medications",
       "Anticoagulants"
     ],
-    image_id: "https://raguzwxnrdanynjnppze.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-tamarind-leaf.png",
+    image_id: "https://xdtqctmkjracusybbspr.supabase.co/storage/v1/object/public/fruitleaf-images/fruitleaf-tamarind-leaf.png",
     source_notes: "African and Caribbean ethnobotanical tradition. Drug-tamarind interaction documented in clinical pharmacology literature (aspirin absorption increase).",
     slug: "tamarind-leaf",
     fruit_id: "12",
